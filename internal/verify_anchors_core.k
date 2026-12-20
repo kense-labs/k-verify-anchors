@@ -1,4 +1,4 @@
-namespace core;
+namespace verify_anchors_core;
 
 import std;
 
