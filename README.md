@@ -1,6 +1,6 @@
 # k-verify-anchors
 
-K0866 · 源码锚点校验 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0866 · 源码锚点校验 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 源码验证锚点校验器，检查目标锚点片段在源码中是否精确出现一次且位于期望行范围内，防止多匹配或漂移。
 
@@ -11,7 +11,7 @@ K0866 · 源码锚点校验 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import verify_anchors;`：
 
 ```sh
-k add kense-labs/k-verify-anchors --version "^0.1.0"
+k add kense-labs/k-verify-anchors --version "^0.1.1"
 k lock
 k audit
 ```
